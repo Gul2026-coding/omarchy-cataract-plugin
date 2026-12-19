@@ -1,0 +1,25 @@
+
+{
+
+  "schemaVersion": 1,
+
+  "id": "io.github.gul2026.cataract",
+
+  "name": "Global Cataract Backlog",
+
+  "version": "1.0.0",
+
+  "description": "Displays global Cataract Surgical Rate (CSR) vs. Effective Cataract Surgical Coverage (eCSC) by income group.",
+
+  "author": "Gul2026-coding",
+
+  "kinds": ["panel"],
+
+  "entryPoints": {
+
+    "panel": "Panel.qml"
+
+  }
+
+}
+
